@@ -1,0 +1,1 @@
+Kai-Says is a memory game that will relay a sequence of colors to the user. The user then must input back the correct sequence to move on to the next level where the sequence length is longer. If the input is wrong in anyway GAME OVER!
